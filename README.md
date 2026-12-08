@@ -51,7 +51,7 @@ public/
 Todos los datos están centralizados en `lib/site.ts`:
 
 - Teléfono y WhatsApp: `+56 9 9996 0549`
-- Correo: `contacto@buildupcomercial.cl`
+- Correo: `jaimediazceo@gmail.com`
 - Dirección: `Avenida Macul 3072, Santiago`
 - Dominio: `https://buildupcomercial.cl`
 
