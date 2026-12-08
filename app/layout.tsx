@@ -59,16 +59,12 @@ export const viewport: Viewport = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
+  // La clase "js" activa las animaciones de aparición desde el primer pintado.
+  // Va fija en el HTML para que el contenido nunca parpadee; si el navegador no
+  // ejecuta JavaScript, globals.css (scripting: none) deja todo visible.
   return (
-    <html lang="es-CL" suppressHydrationWarning>
-      <body>
-        <script
-          dangerouslySetInnerHTML={{
-            __html: "document.documentElement.classList.add('js');",
-          }}
-        />
-        {children}
-      </body>
+    <html lang="es-CL" className="js">
+      <body>{children}</body>
     </html>
   );
 }

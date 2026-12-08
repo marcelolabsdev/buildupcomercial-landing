@@ -34,10 +34,10 @@ export default function Hero() {
           ref={imageRef}
           src="/img/hero.jpg"
           alt="Interior de una cafetería con plantas, sillas de mimbre y luz natural"
-          fill
+          width={1800}
+          height={1234}
           priority
           sizes="100vw"
-          style={{ height: "112%" }}
         />
       </div>
       <div className="hero__scrim" aria-hidden="true"></div>
