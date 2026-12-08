@@ -63,8 +63,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   // Va fija en el HTML para que el contenido nunca parpadee; si el navegador no
   // ejecuta JavaScript, globals.css (scripting: none) deja todo visible.
   return (
-    <html lang="es-CL" className="js">
-      <body>{children}</body>
+    // Extensiones del navegador (ColorZilla, gestores de contraseñas, lectores,
+    // etc.) inyectan atributos en <html>/<body> antes de que React hidrate y eso
+    // aparece como "hydration mismatch". suppressHydrationWarning silencia solo
+    // los atributos de estos dos nodos, no desajustes del contenido de la página.
+    <html lang="es-CL" className="js" suppressHydrationWarning>
+      <body suppressHydrationWarning>{children}</body>
     </html>
   );
 }
