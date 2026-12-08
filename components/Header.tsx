@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useState } from "react";
 
 const links = [
@@ -53,9 +54,14 @@ export default function Header() {
     >
       <div className="container header__inner">
         <a href="#inicio" className="brand" aria-label="BUILD UP COMERCIAL — inicio">
-          <span className="brand__mark" aria-hidden="true">
-            B
-          </span>
+          <Image
+            src="/img/logo-buildup.png"
+            alt=""
+            width={256}
+            height={131}
+            className="brand__mark"
+            priority
+          />
           <span className="brand__text">
             <span className="brand__name">BUILD UP</span>
             <span className="brand__sub">C O M E R C I A L</span>

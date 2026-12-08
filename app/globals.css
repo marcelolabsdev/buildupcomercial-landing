@@ -244,17 +244,10 @@ fieldset { margin: 0; padding: 0; border: 0; }
   flex: 0 0 auto;
 }
 .brand__mark {
-  width: 42px;
-  height: 42px;
-  display: grid;
-  place-items: center;
-  background: var(--cobre);
-  color: var(--grafito);
-  font-family: "Montserrat", sans-serif;
-  font-weight: 900;
-  font-size: 1.35rem;
-  line-height: 1;
-  letter-spacing: -0.05em;
+  width: 72px;
+  height: auto;
+  flex: 0 0 auto;
+  display: block;
 }
 .brand__text { display: flex; flex-direction: column; line-height: 1; }
 .brand__name {
@@ -1509,7 +1502,7 @@ fieldset { margin: 0; padding: 0; border: 0; }
 
 @media (max-width: 640px) {
   .header__inner { height: 74px; }
-  .brand__mark { width: 38px; height: 38px; font-size: 1.2rem; }
+  .brand__mark { width: 60px; }
   .brand__name { font-size: 0.94rem; }
   .brand__sub { font-size: 0.46rem; letter-spacing: 0.4em; }
 

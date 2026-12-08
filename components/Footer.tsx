@@ -1,3 +1,4 @@
+import Image from "next/image";
 import CurrentYear from "./CurrentYear";
 import { site } from "@/lib/site";
 
@@ -7,9 +8,13 @@ export default function Footer() {
       <div className="container footer__top">
         <div className="footer__brand">
           <a href="#inicio" className="brand" aria-label="BUILD UP COMERCIAL — inicio">
-            <span className="brand__mark" aria-hidden="true">
-              B
-            </span>
+            <Image
+              src="/img/logo-buildup.png"
+              alt=""
+              width={256}
+              height={131}
+              className="brand__mark"
+            />
             <span className="brand__text">
               <span className="brand__name">BUILD UP</span>
               <span className="brand__sub">C O M E R C I A L</span>
@@ -26,9 +31,6 @@ export default function Footer() {
           <h4>Contacto</h4>
           <a href={`mailto:${site.email}`}>{site.email}</a>
           <a href={site.phoneHref}>{site.phoneDisplay}</a>
-          <a href={site.whatsappHref} target="_blank" rel="noopener noreferrer">
-            WhatsApp
-          </a>
           <span>Santiago · Región Metropolitana</span>
           <span>Villa Alemana · Región de Valparaíso</span>
         </div>
