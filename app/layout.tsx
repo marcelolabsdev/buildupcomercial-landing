@@ -10,7 +10,7 @@ const ogDescription =
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "BUILD UP COMERCIAL — Diseño, construcción y habilitación de espacios comerciales",
+    default: "BUILD UP COMERCIAL | Habilitación de locales comerciales",
     template: `%s | ${site.name}`,
   },
   description: site.description,
@@ -51,6 +51,13 @@ export const metadata: Metadata = {
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
   },
 };
 

@@ -15,27 +15,73 @@ import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
 import ScrollReveal from "@/components/ScrollReveal";
 import { site } from "@/lib/site";
+import { faqs } from "@/lib/faq";
+
+const serviceNames = [
+  "Evaluación y factibilidad",
+  "Diseño y arquitectura",
+  "Construcción y remodelación",
+  "Fabricación de mobiliario",
+  "Equipamiento integral",
+  "Gestión de permisos",
+  "Proyectos llave en mano",
+];
 
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "@id": `${site.url}/#business`,
-  name: site.name,
-  legalName: site.legalName,
-  description:
-    "Diseño, construcción, equipamiento y habilitación integral de cafeterías, heladerías, pastelerías y restaurantes en Chile.",
-  url: site.url,
-  telephone: `+${site.whatsappNumber}`,
-  email: site.email,
-  slogan: site.slogan,
-  areaServed: "Chile",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: site.address.street,
-    addressLocality: site.address.city,
-    addressRegion: site.address.region,
-    addressCountry: site.address.country,
-  },
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": `${site.url}/#business`,
+      name: site.name,
+      legalName: site.legalName,
+      description:
+        "Diseño, construcción, equipamiento y habilitación integral de cafeterías, heladerías, pastelerías y restaurantes en Chile.",
+      url: site.url,
+      logo: `${site.url}/icon.png`,
+      image: `${site.url}/img/og.jpg`,
+      telephone: `+${site.whatsappNumber}`,
+      email: site.email,
+      slogan: site.slogan,
+      areaServed: [
+        { "@type": "City", name: "Santiago" },
+        { "@type": "City", name: "Villa Alemana" },
+        { "@type": "Country", name: "Chile" },
+      ],
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: site.address.street,
+        addressLocality: site.address.city,
+        addressRegion: site.address.region,
+        addressCountry: site.address.country,
+      },
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Servicios de habilitación comercial",
+        itemListElement: serviceNames.map((name) => ({
+          "@type": "Offer",
+          itemOffered: { "@type": "Service", name },
+        })),
+      },
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${site.url}/#website`,
+      url: site.url,
+      name: site.name,
+      inLanguage: "es-CL",
+      publisher: { "@id": `${site.url}/#business` },
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${site.url}/#faq`,
+      mainEntity: faqs.map((faq) => ({
+        "@type": "Question",
+        name: faq.question,
+        acceptedAnswer: { "@type": "Answer", text: faq.answer },
+      })),
+    },
+  ],
 };
 
 export default function Home() {

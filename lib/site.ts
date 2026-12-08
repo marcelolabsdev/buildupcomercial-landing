@@ -5,7 +5,7 @@ export const site = {
   legalName: "BUILD UP COMERCIAL SpA",
   slogan: "Espacios comerciales listos para operar",
   description:
-    "Transformamos locales comerciales en negocios operativos. Diseño, construcción, equipamiento y gestión de permisos para cafeterías, heladerías, pastelerías y restaurantes en todo Chile.",
+    "Diseño, construcción, equipamiento y habilitación de cafeterías, heladerías, pastelerías y restaurantes en Chile. Proyectos llave en mano.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://buildupcomercial.cl",
   email: "jaimediazceo@gmail.com",
   phoneDisplay: "+56 9 9996 0549",

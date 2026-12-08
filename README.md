@@ -36,12 +36,16 @@ app/
   page.tsx            Ensamblado de la landing y datos estructurados
   globals.css         Estilos del sitio
   fonts.css           @font-face locales
-  icon.svg            Favicon
+  icon.png            Favicon 512×512 (logo)
+  apple-icon.png      Icono para iOS 180×180
+  favicon.ico         Favicon 16/32/48 px
   sitemap.ts          Sitemap XML
   robots.ts           Robots.txt
 components/           Secciones e interactividad
 lib/site.ts           Datos de contacto y configuración del sitio
+lib/faq.ts            Preguntas frecuentes (sección y schema FAQPage)
 public/
+  llms.txt            Resumen del sitio para modelos de lenguaje
   img/                Fotografías y portada para redes (og.jpg)
   fonts/              Montserrat y Roboto (archivos locales)
 ```
@@ -90,7 +94,10 @@ Idealmente en formato horizontal, 1600–2400 px de ancho y menos de 600 KB.
 ## Dominio y SEO
 
 - Canonical, Open Graph y sitemap apuntan a `https://buildupcomercial.cl`.
-- Los datos estructurados incluyen teléfono, correo y dirección.
+- Los datos estructurados (`@graph`) incluyen `ProfessionalService` con catálogo de
+  servicios y cobertura, `WebSite` y `FAQPage` con las 6 preguntas visibles.
+- `public/llms.txt` ofrece un resumen en Markdown para modelos de lenguaje; se
+  sirve en `/llms.txt` y debe actualizarse si cambian servicios o datos de contacto.
 - La imagen `og.jpg` debe vivir en `public/img/og.jpg` para que Vercel la sirva
   en las vistas previas de WhatsApp y LinkedIn.
 
