@@ -1408,7 +1408,7 @@ fieldset { margin: 0; padding: 0; border: 0; }
   transform: translateY(26px);
   transition: opacity 0.85s var(--ease), transform 0.85s var(--ease);
 }
-.js [data-reveal].is-in { opacity: 1; transform: none; }
+.js [data-reveal][data-reveal-in] { opacity: 1; transform: none; }
 
 /* ---------- Entrada del hero ---------- */
 /* El hero se anima con CSS, sin depender de JavaScript: si la hidratación tarda
