@@ -6,6 +6,7 @@ type Brand = {
   width: number;
   height: number;
   className: string;
+  href: string;
 };
 
 // Marcas y proveedores presentes en los proyectos. No son clientes ni socios:
@@ -17,6 +18,7 @@ const brands: Brand[] = [
     width: 640,
     height: 146,
     className: "brands__logo brands__logo--bosch",
+    href: "https://www.bosch.cl/",
   },
   {
     name: "Masisa",
@@ -24,6 +26,7 @@ const brands: Brand[] = [
     width: 250,
     height: 33,
     className: "brands__logo brands__logo--masisa",
+    href: "https://www.masisa.com/",
   },
   {
     name: "Design Soluciones Constructivas",
@@ -31,6 +34,7 @@ const brands: Brand[] = [
     width: 107,
     height: 85,
     className: "brands__logo brands__logo--design",
+    href: "https://designsa.cl/",
   },
 ];
 
@@ -51,13 +55,21 @@ export default function Brands() {
         <ul className="brands__list">
           {brands.map((brand) => (
             <li className="brands__item" data-reveal key={brand.src}>
-              <Image
-                src={brand.src}
-                alt={brand.name}
-                width={brand.width}
-                height={brand.height}
-                className={brand.className}
-              />
+              <a
+                className="brands__link"
+                href={brand.href}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <Image
+                  src={brand.src}
+                  alt={brand.name}
+                  width={brand.width}
+                  height={brand.height}
+                  className={brand.className}
+                />
+                <span className="sr-only">(se abre en pestaña nueva)</span>
+              </a>
             </li>
           ))}
         </ul>
