@@ -128,7 +128,25 @@ export default function Projects() {
           comercial.
         </p>
 
-        <BeforeAfter />
+        <BeforeAfter
+          beforeSrc="/img/antes.jpg"
+          beforeAlt="Arquitecto dibujando el plano de un local antes de su habilitación"
+          afterSrc="/img/despues.jpg"
+          afterAlt="Interior de cafetería terminado y listo para operar"
+          captionTitle="El punto de partida y el resultado."
+          captionText="Así entendemos una transformación comercial: del local vacío a un negocio listo para operar."
+          label="Comparar antes y después: local vacío y cafetería terminada"
+        />
+
+        <BeforeAfter
+          beforeSrc="/img/obra.jpg"
+          beforeAlt="Estructura de construcción en obra antes de la habilitación del local"
+          afterSrc="/img/restaurante.jpg"
+          afterAlt="Restaurante terminado, amoblado y en operación"
+          captionTitle="De la obra a la apertura."
+          captionText="La misma disciplina en todas las etapas: ejecución, terminaciones y puesta en marcha del local."
+          label="Comparar antes y después: obra en ejecución y restaurante terminado"
+        />
       </div>
     </section>
   );

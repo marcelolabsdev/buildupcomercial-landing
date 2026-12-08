@@ -805,6 +805,8 @@ fieldset { margin: 0; padding: 0; border: 0; }
 
 /* Antes / después */
 .ba-wrap { margin-top: clamp(64px, 8vw, 108px); }
+/* Dos comparadores seguidos: menos aire entre ellos que respecto de la grilla. */
+.ba-wrap + .ba-wrap { margin-top: clamp(28px, 4vw, 56px); }
 .ba {
   --pos: 50%;
   position: relative;
@@ -825,7 +827,8 @@ fieldset { margin: 0; padding: 0; border: 0; }
 .ba__after {
   position: absolute;
   inset: 0;
-  clip-path: inset(0 calc(100% - var(--pos)) 0 0);
+  /* El resultado se muestra a la derecha del divisor, bajo la etiqueta "Después". */
+  clip-path: inset(0 0 0 var(--pos));
 }
 .ba__after::after {
   content: "";

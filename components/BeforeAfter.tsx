@@ -5,10 +5,36 @@ import { useEffect, useRef, useState, type CSSProperties, type KeyboardEvent, ty
 
 const clamp = (value: number) => Math.max(0, Math.min(100, value));
 
-export default function BeforeAfter() {
+type BeforeAfterProps = {
+  beforeSrc: string;
+  beforeAlt: string;
+  afterSrc: string;
+  afterAlt: string;
+  captionTitle: string;
+  captionText: string;
+  label?: string;
+};
+
+export default function BeforeAfter({
+  beforeSrc,
+  beforeAlt,
+  afterSrc,
+  afterAlt,
+  captionTitle,
+  captionText,
+  label = "Comparar antes y después",
+}: BeforeAfterProps) {
   const [pos, setPos] = useState(50);
   const containerRef = useRef<HTMLDivElement>(null);
   const dragging = useRef(false);
+  // Demo automático: se cancela en cuanto la persona interactúa, para que su
+  // movimiento no sea sobrescrito por la animación.
+  const demo = useRef({ frame: 0, cancelled: false });
+
+  const stopDemo = () => {
+    demo.current.cancelled = true;
+    cancelAnimationFrame(demo.current.frame);
+  };
 
   const updateFromClientX = (clientX: number) => {
     const el = containerRef.current;
@@ -23,7 +49,6 @@ export default function BeforeAfter() {
     if (reduce || !el || !("IntersectionObserver" in window)) return;
 
     let seen = false;
-    let frame = 0;
 
     const observer = new IntersectionObserver(
       (entries) => {
@@ -32,14 +57,15 @@ export default function BeforeAfter() {
 
         const start = performance.now();
         const animate = (now: number) => {
+          if (demo.current.cancelled) return;
           const progress = Math.min((now - start) / 900, 1);
           const eased = 1 - Math.pow(1 - progress, 3);
           setPos(50 + Math.sin(eased * Math.PI) * 16);
-          if (progress < 1) frame = requestAnimationFrame(animate);
+          if (progress < 1) demo.current.frame = requestAnimationFrame(animate);
           else setPos(50);
         };
 
-        frame = requestAnimationFrame(animate);
+        demo.current.frame = requestAnimationFrame(animate);
         observer.disconnect();
       },
       { threshold: 0.4 }
@@ -48,11 +74,12 @@ export default function BeforeAfter() {
     observer.observe(el);
     return () => {
       observer.disconnect();
-      cancelAnimationFrame(frame);
+      cancelAnimationFrame(demo.current.frame);
     };
   }, []);
 
   const onPointerDown = (event: PointerEvent<HTMLDivElement>) => {
+    stopDemo();
     dragging.current = true;
     try {
       event.currentTarget.setPointerCapture(event.pointerId);
@@ -71,6 +98,7 @@ export default function BeforeAfter() {
   };
 
   const onKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
+    stopDemo();
     const step = event.shiftKey ? 10 : 2;
     switch (event.key) {
       case "ArrowLeft":
@@ -106,21 +134,9 @@ export default function BeforeAfter() {
         onPointerUp={stopDragging}
         onPointerCancel={stopDragging}
       >
-        <Image
-          className="ba__img ba__img--before"
-          src="/img/antes.jpg"
-          alt="Obra en bruto antes de la habilitación comercial"
-          fill
-          sizes="100vw"
-        />
+        <Image className="ba__img ba__img--before" src={beforeSrc} alt={beforeAlt} fill sizes="100vw" />
         <div className="ba__after" data-ba-after>
-          <Image
-            className="ba__img"
-            src="/img/despues.jpg"
-            alt="Interior de cafetería terminado y listo para operar"
-            fill
-            sizes="100vw"
-          />
+          <Image className="ba__img" src={afterSrc} alt={afterAlt} fill sizes="100vw" />
         </div>
 
         <div
@@ -128,7 +144,7 @@ export default function BeforeAfter() {
           data-ba-handle
           role="slider"
           tabIndex={0}
-          aria-label="Comparar antes y después"
+          aria-label={label}
           aria-valuemin={0}
           aria-valuemax={100}
           aria-valuenow={Math.round(pos)}
@@ -149,8 +165,7 @@ export default function BeforeAfter() {
       <div className="ba__caption">
         <span className="tag-ref">Simulación referencial</span>
         <p>
-          <strong>El punto de partida y el resultado.</strong> Así entendemos una
-          transformación comercial: del local vacío a un negocio listo para operar.
+          <strong>{captionTitle}</strong> {captionText}
         </p>
       </div>
     </div>
