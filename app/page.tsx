@@ -8,6 +8,7 @@ import Projects from "@/components/Projects";
 import Differentiator from "@/components/Differentiator";
 import Equipment from "@/components/Equipment";
 import Coverage from "@/components/Coverage";
+import Brands from "@/components/Brands";
 import QuoteSection from "@/components/QuoteSection";
 import FAQ from "@/components/FAQ";
 import FinalCTA from "@/components/FinalCTA";
@@ -108,6 +109,7 @@ export default function Home() {
         <Differentiator />
         <Equipment />
         <Coverage />
+        <Brands />
         <QuoteSection />
         <FAQ />
         <FinalCTA />

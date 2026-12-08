@@ -1026,6 +1026,43 @@ fieldset { margin: 0; padding: 0; border: 0; }
 }
 .coverage__card--ghost .coverage__code { color: #9AA0A6; }
 
+/* ---------- Marcas y proveedores ---------- */
+/* Franja clara entre Cobertura y el cotizador: los logos conservan su color
+   original, así que necesitan un fondo claro para leerse bien. */
+.brands {
+  padding-block: clamp(34px, 4.4vw, 58px);
+  background: var(--white);
+  color: var(--ink);
+  border-block: 1px solid var(--line-light);
+}
+.brands__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(32px, 5vw, 72px);
+}
+.brands__text { max-width: 380px; }
+.brands__title { margin-bottom: 0; }
+.brands__text p {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+.brands__list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: clamp(28px, 4.6vw, 68px);
+}
+/* Misma altura óptica: los wordmarks se igualan por altura de letra y el logo
+   de Design (emblema más texto) va más alto para que su nombre se lea. */
+.brands__logo { display: block; width: auto; }
+.brands__logo--bosch { height: clamp(22px, 2vw, 28px); }
+.brands__logo--masisa { height: clamp(17px, 1.55vw, 22px); }
+.brands__logo--design { height: clamp(36px, 3.3vw, 46px); }
+
 /* ---------- Cotizador ---------- */
 .quote-section { padding-bottom: var(--section-y); }
 .quote {
@@ -1495,6 +1532,9 @@ fieldset { margin: 0; padding: 0; border: 0; }
   .equip__media { aspect-ratio: 16 / 11; }
 
   .coverage { grid-template-columns: 1fr; }
+
+  .brands__inner { flex-direction: column; align-items: flex-start; gap: 26px; }
+  .brands__list { justify-content: flex-start; }
 
   .quote { grid-template-columns: 1fr; }
   .quote__aside { position: static; }
