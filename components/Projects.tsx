@@ -51,7 +51,7 @@ const projects = [
     alt: "Equipamiento y barra de cafetería",
     tag: "Equipamiento",
     title: "Puesta en marcha · Maquinaria y operación",
-    full: true,
+    full: false,
   },
 ];
 
