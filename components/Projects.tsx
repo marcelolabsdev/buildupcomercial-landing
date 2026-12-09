@@ -23,8 +23,8 @@ const projects = [
   },
   {
     cat: "heladerias",
-    img: "/img/heladeria.webp",
-    alt: "Helado artesanal, detalle de producto",
+    img: "/img/heladeria-vitrina.webp",
+    alt: "Vitrina de heladería con helados artesanales de distintos sabores",
     tag: "Heladería",
     title: "Concepto Gelateria · Vitrina y atención",
     full: false,

@@ -74,7 +74,7 @@ se rotulan en la página. Reemplazar los archivos de `public/img/` manteniendo
 los mismos nombres:
 
 - `hero.webp` (portada)
-- `cafe.webp`, `heladeria.webp`, `pasteleria.webp`, `restaurante.webp`
+- `cafe.webp`, `heladeria-vitrina.webp`, `pasteleria.webp`, `restaurante.webp`
 - `antes.webp`, `despues.webp`
 - `equipamiento.webp`, `obra.webp`, `cta.webp`
 - `serv-diseno.webp`, `serv-obra.webp`, `serv-mobiliario.webp`, `serv-entrega.webp`
@@ -108,7 +108,8 @@ mantener el formato WebP y ese ancho (idealmente menos de 400 KB).
 ## Créditos de imágenes
 
 Fotografías de Unsplash bajo la licencia Unsplash (uso comercial permitido).
-Se rotulan como referenciales. Reemplazar por el portafolio real de Leone
+Se rotulan como referenciales. La imagen `heladeria-vitrina.webp` (vitrina de
+helados) es una imagen generada con IA. Reemplazar por el portafolio real de Leone
 (Macul, Villa Alemana e Irarrázabal) cuando esté disponible.
 
 Las cuatro fotos de Servicios provienen de estas imágenes de Unsplash:
