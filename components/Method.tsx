@@ -2,37 +2,37 @@ const steps = [
   {
     num: "01",
     title: "Conocemos tu proyecto",
-    text: "Identificamos tu idea, presupuesto, ubicación y objetivos comerciales.",
+    text: "Idea, presupuesto, ubicación y objetivos.",
   },
   {
     num: "02",
     title: "Evaluamos el inmueble",
-    text: "Revisamos factibilidad técnica, normativa, sanitaria y operacional antes de firmar.",
+    text: "Factibilidad técnica, normativa y sanitaria.",
   },
   {
     num: "03",
     title: "Diseñamos tu negocio",
-    text: "Desarrollamos la propuesta arquitectónica, comercial y de identidad visual.",
+    text: "Propuesta arquitectónica, comercial e identidad.",
   },
   {
     num: "04",
     title: "Definimos la inversión",
-    text: "Presentamos presupuesto, alcance por partidas y planificación de obra.",
+    text: "Presupuesto por partidas y planificación.",
   },
   {
     num: "05",
     title: "Construimos y equipamos",
-    text: "Coordinamos la ejecución y todas las especialidades técnicas del proyecto.",
+    text: "Ejecución y coordinación de especialidades.",
   },
   {
     num: "06",
     title: "Gestionamos la habilitación",
-    text: "Coordinamos la documentación y los permisos aplicables ante cada autoridad.",
+    text: "Trámites y permisos ante cada autoridad.",
   },
   {
     num: "07",
     title: "Entregamos tu proyecto",
-    text: "Entrega conforme al alcance contratado y acompañamiento en la puesta en marcha.",
+    text: "Entrega conforme al alcance y puesta en marcha.",
   },
 ];
 
@@ -51,8 +51,7 @@ export default function Method() {
               <span className="copper">claro y controlado.</span>
             </h2>
             <p className="section__intro" data-reveal>
-              Siete etapas, un solo interlocutor. Sabes en qué punto está tu proyecto,
-              cuánto cuesta y qué viene después.
+              Siete etapas, un solo interlocutor.
             </p>
             <a href="#contacto" className="btn btn--line" data-reveal>
               Agenda una evaluación

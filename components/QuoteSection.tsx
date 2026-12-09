@@ -14,11 +14,6 @@ export default function QuoteSection() {
             <br />
             <span className="ink-soft">comienza aquí.</span>
           </h2>
-          <p className="section__intro" data-reveal>
-            Completa el formulario y recibe una primera evaluación de tu proyecto. Sin costo
-            y sin compromiso.
-          </p>
-
           <ul className="quote__benefits" data-reveal>
             <li>Evaluación inicial de factibilidad</li>
             <li>Orientación de inversión por etapas</li>

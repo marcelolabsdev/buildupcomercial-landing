@@ -14,7 +14,7 @@ export default function Equipment() {
       <div className="container equip">
         <figure className="equip__media" data-reveal>
           <Image
-            src="/img/equipamiento.jpg"
+            src="/img/equipamiento.webp"
             alt="Barra y equipamiento de cafetería"
             fill
             sizes="(min-width: 960px) 45vw, 100vw"
@@ -33,10 +33,6 @@ export default function Equipment() {
             <br />
             <span className="copper">No solo para exhibir.</span>
           </h2>
-          <p className="section__intro" data-reveal>
-            Seleccionamos cada equipo según el concepto, el volumen de venta y el presupuesto
-            del proyecto. Después de la entrega, el negocio tiene que funcionar.
-          </p>
           <ul className="checklist" data-reveal>
             {checklist.map((item) => (
               <li key={item}>{item}</li>

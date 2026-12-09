@@ -2,19 +2,16 @@ const areas = [
   {
     code: "RM",
     title: "Región Metropolitana",
-    text: "Santiago y comunas aledañas. Base de operaciones, diseño y dirección de proyectos.",
     ghost: false,
   },
   {
     code: "V",
     title: "Región de Valparaíso",
-    text: "Villa Alemana, Viña del Mar, Quilpué, Valparaíso y zona interior.",
     ghost: false,
   },
   {
     code: "CL",
     title: "Resto de Chile",
-    text: "Coordinación de equipos regionales y supervisión técnica para proyectos fuera de zona.",
     ghost: true,
   },
 ];
@@ -49,7 +46,6 @@ export default function Coverage() {
             >
               <span className="coverage__code">{area.code}</span>
               <h3>{area.title}</h3>
-              <p>{area.text}</p>
             </article>
           ))}
         </div>

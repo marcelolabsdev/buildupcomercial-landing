@@ -15,7 +15,7 @@ const filters = [
 const projects = [
   {
     cat: "cafeterias",
-    img: "/img/cafe.jpg",
+    img: "/img/cafe.webp",
     alt: "Interior de cafetería de especialidad con mesas de madera",
     tag: "Cafetería de especialidad",
     title: "Concepto Cafetería · Barra y salón",
@@ -23,7 +23,7 @@ const projects = [
   },
   {
     cat: "heladerias",
-    img: "/img/heladeria.jpg",
+    img: "/img/heladeria.webp",
     alt: "Helado artesanal, detalle de producto",
     tag: "Heladería",
     title: "Concepto Gelateria · Vitrina y atención",
@@ -31,7 +31,7 @@ const projects = [
   },
   {
     cat: "pastelerias",
-    img: "/img/pasteleria.jpg",
+    img: "/img/pasteleria.webp",
     alt: "Mostrador de panadería con panes y pastelería artesanal",
     tag: "Pastelería",
     title: "Concepto Boulangerie · Exhibición",
@@ -39,7 +39,7 @@ const projects = [
   },
   {
     cat: "restaurantes",
-    img: "/img/restaurante.jpg",
+    img: "/img/restaurante.webp",
     alt: "Interior cálido de restaurante con mesas y luz ambiente",
     tag: "Restaurante",
     title: "Concepto Restaurante · Salón y barra",
@@ -47,7 +47,7 @@ const projects = [
   },
   {
     cat: "cafeterias",
-    img: "/img/equipamiento.jpg",
+    img: "/img/equipamiento.webp",
     alt: "Equipamiento y barra de cafetería",
     tag: "Equipamiento",
     title: "Puesta en marcha · Maquinaria y operación",
@@ -123,28 +123,27 @@ export default function Projects() {
         </div>
 
         <p className="projects__note" data-reveal>
-          Imágenes referenciales del estándar de diseño. El portafolio fotográfico de los
-          proyectos Leone (Macul, Villa Alemana e Irarrázabal) está disponible en el dossier
-          comercial.
+          Imágenes referenciales. El portafolio de los proyectos Leone está disponible en el
+          dossier comercial.
         </p>
 
         <BeforeAfter
-          beforeSrc="/img/antes.jpg"
+          beforeSrc="/img/antes.webp"
           beforeAlt="Arquitecto dibujando el plano de un local antes de su habilitación"
-          afterSrc="/img/despues.jpg"
+          afterSrc="/img/despues.webp"
           afterAlt="Interior de cafetería terminado y listo para operar"
           captionTitle="El punto de partida y el resultado."
-          captionText="Así entendemos una transformación comercial: del local vacío a un negocio listo para operar."
+          captionText="Del local vacío a un negocio listo para operar."
           label="Comparar antes y después: local vacío y cafetería terminada"
         />
 
         <BeforeAfter
-          beforeSrc="/img/obra.jpg"
+          beforeSrc="/img/obra.webp"
           beforeAlt="Estructura de construcción en obra antes de la habilitación del local"
-          afterSrc="/img/restaurante.jpg"
+          afterSrc="/img/restaurante.webp"
           afterAlt="Restaurante terminado, amoblado y en operación"
           captionTitle="De la obra a la apertura."
-          captionText="La misma disciplina en todas las etapas: ejecución, terminaciones y puesta en marcha del local."
+          captionText="Ejecución, terminaciones y puesta en marcha."
           label="Comparar antes y después: obra en ejecución y restaurante terminado"
         />
       </div>

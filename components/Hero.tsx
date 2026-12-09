@@ -32,7 +32,7 @@ export default function Hero() {
       <div className="hero__media">
         <Image
           ref={imageRef}
-          src="/img/hero.jpg"
+          src="/img/hero.webp"
           alt="Interior de una cafetería con plantas, sillas de mimbre y luz natural"
           width={1800}
           height={1234}

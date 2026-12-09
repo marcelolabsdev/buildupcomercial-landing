@@ -19,13 +19,10 @@ import { site } from "@/lib/site";
 import { faqs } from "@/lib/faq";
 
 const serviceNames = [
-  "Evaluación y factibilidad",
-  "Diseño y arquitectura",
+  "Evaluación y diseño",
   "Construcción y remodelación",
-  "Fabricación de mobiliario",
-  "Equipamiento integral",
-  "Gestión de permisos",
-  "Proyectos llave en mano",
+  "Mobiliario y equipamiento",
+  "Permisos y llave en mano",
 ];
 
 const jsonLd = {

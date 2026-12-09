@@ -4,7 +4,7 @@ export default function FinalCTA() {
   return (
     <section className="final-cta">
       <div className="final-cta__media">
-        <Image src="/img/cta.jpg" alt="" fill sizes="100vw" />
+        <Image src="/img/cta.webp" alt="" fill sizes="100vw" />
       </div>
       <div className="container final-cta__inner">
         <p className="eyebrow eyebrow--light" data-reveal>
