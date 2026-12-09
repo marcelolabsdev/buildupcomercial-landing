@@ -25,6 +25,21 @@ export default function About() {
               Soluciones integrales para transformar un espacio comercial en un negocio
               listo para operar.
             </p>
+
+            <div className="values">
+              <article className="value" data-reveal>
+                <span className="value__num">01</span>
+                <h3>Calidad</h3>
+              </article>
+              <article className="value" data-reveal>
+                <span className="value__num">02</span>
+                <h3>Confianza</h3>
+              </article>
+              <article className="value" data-reveal>
+                <span className="value__num">03</span>
+                <h3>Funcionalidad</h3>
+              </article>
+            </div>
           </div>
 
           <figure className="about__media" data-reveal>
@@ -39,21 +54,6 @@ export default function About() {
               Habilitación comercial · Obra en proceso
             </figcaption>
           </figure>
-        </div>
-
-        <div className="values">
-          <article className="value" data-reveal>
-            <span className="value__num">01</span>
-            <h3>Calidad</h3>
-          </article>
-          <article className="value" data-reveal>
-            <span className="value__num">02</span>
-            <h3>Confianza</h3>
-          </article>
-          <article className="value" data-reveal>
-            <span className="value__num">03</span>
-            <h3>Funcionalidad</h3>
-          </article>
         </div>
       </div>
     </section>
