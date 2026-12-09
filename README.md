@@ -73,13 +73,17 @@ Las imágenes actuales son **referenciales** (Unsplash, licencia comercial) y as
 se rotulan en la página. Reemplazar los archivos de `public/img/` manteniendo
 los mismos nombres:
 
-- `hero.jpg` (portada)
-- `cafe.jpg`, `heladeria.jpg`, `pasteleria.jpg`, `restaurante.jpg`
-- `antes.jpg`, `despues.jpg`
-- `equipamiento.jpg`, `obra.jpg`, `cta.jpg`
-- `og.jpg` (vista previa al compartir el link, 1200×630)
+- `hero.webp` (portada)
+- `cafe.webp`, `heladeria.webp`, `pasteleria.webp`, `restaurante.webp`
+- `antes.webp`, `despues.webp`
+- `equipamiento.webp`, `obra.webp`, `cta.webp`
+- `serv-diseno.webp`, `serv-obra.webp`, `serv-mobiliario.webp`, `serv-entrega.webp`
+  (tarjetas de Servicios)
+- `og.jpg` (vista previa al compartir el link, 1200×630; debe mantenerse en JPG)
 
-Idealmente en formato horizontal, 1600–2400 px de ancho y menos de 600 KB.
+Las fotos están en WebP de 1600 px de ancho: pesan menos y el optimizador de
+Next/Vercel las sirve en el formato que acepte cada navegador. Al reemplazarlas,
+mantener el formato WebP y ese ancho (idealmente menos de 400 KB).
 
 ## Publicación en Vercel
 
@@ -106,3 +110,10 @@ Idealmente en formato horizontal, 1600–2400 px de ancho y menos de 600 KB.
 Fotografías de Unsplash bajo la licencia Unsplash (uso comercial permitido).
 Se rotulan como referenciales. Reemplazar por el portafolio real de Leone
 (Macul, Villa Alemana e Irarrázabal) cuando esté disponible.
+
+Las cuatro fotos de Servicios provienen de estas imágenes de Unsplash:
+
+- Evaluación y diseño — `https://images.unsplash.com/photo-1503387837-b154d5074bd2`
+- Construcción y remodelación — `https://images.unsplash.com/photo-1504307651254-35680f356dfd`
+- Mobiliario y equipamiento — `https://images.unsplash.com/photo-1505798577917-a65157d3320a`
+- Permisos y llave en mano — `https://images.unsplash.com/photo-1472851294608-062f824d29cc`
